@@ -6,11 +6,9 @@ I'm a beginner building real skills step by step: **Python** and **SQL** basics,
 
 ## 🌱 Learning projects
 
-All three projects live in my portfolio repo: **[Mohammed-amine](https://github.com/Mohammed01-1/Mohammed-amine)**
-
-- **[Qingdao Internship Tracker](https://github.com/Mohammed01-1/Mohammed-amine/tree/main/qingdao-internship-tracker)** — Python + SQLite CLI to track internship applications: add, filter, update status, statistics, CSV export.
-- **[Student Score Manager](https://github.com/Mohammed01-1/Mohammed-amine/tree/main/student-score-manager)** — Python + SQLite: students and scores, averages, ranking, search, CSV export.
-- **[Cybersecurity Beginner Tools](https://github.com/Mohammed01-1/Mohammed-amine/tree/main/cybersecurity-beginner-tools)** — password strength checker + log analyzer for spotting failed-login patterns. For learning and defense only.
+- **[Qingdao Internship Tracker](https://github.com/Mohammed01-1/qingdao-internship-tracker)** — Python + SQLite CLI to track internship applications: add, filter, update status, statistics, CSV export.
+- **[Student Score Manager](https://github.com/Mohammed01-1/student-score-manager)** — Python + SQLite: students and scores, averages, ranking, search, CSV export.
+- **[Cybersecurity Beginner Tools](https://github.com/Mohammed01-1/cybersecurity-beginner-tools)** — password strength checker + log analyzer for spotting failed-login patterns. For learning and defense only.
 
 Each project has tests and a beginner-friendly README with what I learned and how to run it.
 
